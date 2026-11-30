@@ -1,31 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&display=swap');
-
-:root {
-  --md-code-bg-color: #0d0d1a;
-  --md-code-fg-color: #e8e8f0;
+/* Cheat Ship: Material slate with its deep purple header, one accent, reading text in a sans. */
+:root, [data-md-color-scheme="slate"] {
+  --md-code-fg-color: #f2eefa;
+  --md-typeset-a-color: #b39ddb;
+  --md-accent-fg-color: #b39ddb;
 }
 
-.md-typeset code {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.78em;
-}
+.md-header__title { font-family: 'JetBrains Mono', monospace; font-weight: 500; }
 
-.md-typeset pre {
-  font-family: 'JetBrains Mono', monospace;
-}
+.md-typeset { font-size: 0.8rem; line-height: 1.7; }
+.md-typeset h1 { font-weight: 500; }
+.md-typeset h2, .md-typeset h3 { font-weight: 500; }
+.md-typeset code, .md-typeset pre { font-family: 'JetBrains Mono', monospace; }
+.md-typeset code { font-size: 0.82em; }
+.md-typeset pre > code { border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 8px; }
 
-/* tighten up admonition padding */
-.md-typeset .admonition,
-.md-typeset details {
-  font-size: 0.85rem;
-}
+.md-typeset .admonition, .md-typeset details { font-size: 0.8rem; }
+.md-typeset table:not([class]) { font-size: 0.78rem; }
+.md-typeset table:not([class]) th { font-weight: 500; }
 
-/* make tables slightly smaller */
-.md-typeset table:not([class]) {
-  font-size: 0.8rem;
-}
-
-/* copy button always visible */
-.md-clipboard {
-  opacity: 0.5;
-}
+/* copy button stays findable without competing with the code */
+.md-clipboard { opacity: 0.5; }
+.md-clipboard:hover { opacity: 1; }

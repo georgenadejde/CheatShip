@@ -1,13 +1,13 @@
 # ~/CheatShip - made by bung3r
 
-Personal hacking cheat sheet — built from writeups, CTFs, course notes, and personal projects.
+Personal hacking cheat sheet, built from writeups, CTFs, course notes and personal projects.
 
 ---
 
 ## Sections
 
 | Section | What's inside |
-|:---|---:|
+|:---|:---|
 | [Nmap](enumeration/nmap.md) | Scan types, NSE scripts, stealth & evasion |
 | [Gobuster](enumeration/gobuster.md) | Dir, DNS, vhost enumeration |
 | [Passive Recon](enumeration/recon.md) | OSINT tools, Google dorks, DNS |
@@ -25,4 +25,4 @@ Personal hacking cheat sheet — built from writeups, CTFs, course notes, and pe
 
 ---
 
-*Links: [Portfolio](https://georgenadejde.github.io) · [GitHub](https://github.com/georgenadejde)*
+Links: [Portfolio](https://georgenadejde.github.io), [GitHub](https://github.com/georgenadejde)
