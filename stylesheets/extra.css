@@ -1,0 +1,23 @@
+/* Cheat Ship: Material slate with its deep purple header, one accent, reading text in a sans. */
+:root, [data-md-color-scheme="slate"] {
+  --md-code-fg-color: #f2eefa;
+  --md-typeset-a-color: #b39ddb;
+  --md-accent-fg-color: #b39ddb;
+}
+
+.md-header__title { font-family: 'JetBrains Mono', monospace; font-weight: 500; }
+
+.md-typeset { font-size: 0.8rem; line-height: 1.7; }
+.md-typeset h1 { font-weight: 500; }
+.md-typeset h2, .md-typeset h3 { font-weight: 500; }
+.md-typeset code, .md-typeset pre { font-family: 'JetBrains Mono', monospace; }
+.md-typeset code { font-size: 0.82em; }
+.md-typeset pre > code { border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 8px; }
+
+.md-typeset .admonition, .md-typeset details { font-size: 0.8rem; }
+.md-typeset table:not([class]) { font-size: 0.78rem; }
+.md-typeset table:not([class]) th { font-weight: 500; }
+
+/* copy button stays findable without competing with the code */
+.md-clipboard { opacity: 0.5; }
+.md-clipboard:hover { opacity: 1; }
