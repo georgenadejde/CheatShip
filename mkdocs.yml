@@ -9,9 +9,9 @@ theme:
   palette:
     scheme: slate
     primary: deep purple
-    accent: teal
+    accent: deep purple
   font:
-    text: JetBrains Mono
+    text: IBM Plex Sans
     code: JetBrains Mono
   features:
     - navigation.tabs
